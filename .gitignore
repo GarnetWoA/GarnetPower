@@ -4,3 +4,4 @@ cert/
 *.pfx
 *.obj
 minipep-unsigned.sys
+minipep-unsigned.lib

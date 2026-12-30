@@ -4,6 +4,7 @@
 set -eu
 D=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
 T=$D/../../tools/kmdf_toolchain
+if [ -f "$D/../GarnetKit/SOURCES.txt" ]; then T=$D/../GarnetKit; fi
 WDK=$T/wdk/c
 SDK=$T/sdk/c
 
