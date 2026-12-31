@@ -18,7 +18,7 @@ not BSRC-derived values. Index 1 (14.7456 MHz, left on by UEFI) is reported as
 current; other rates are failed explicitly, never faked. No hardware is touched.
 
 Build from a clean clone with the prerequisites in
-[`docs/informes/KMDF_TOOLCHAIN.md`](../../docs/informes/KMDF_TOOLCHAIN.md);
+[`docs/informes/KMDF_TOOLCHAIN.md`](https://github.com/GarnetWoA/GarnetWoA/blob/main/docs/informes/KMDF_TOOLCHAIN.md);
 `build.sh` produces an unsigned SYS. Never use or expect private artifacts or
 the author's certificate.
 
@@ -39,7 +39,7 @@ Move-Item -Force C:\staging\minipep.cat C:\staging\minipep\
 ```
 
 The private key stays in `LocalMachine\My`; only the `.cer` may be shared.
-PFX handling and Linux-side signing: [`docs/DRIVER_KIT.md#signing`](../../docs/DRIVER_KIT.md#signing).
+PFX handling and Linux-side signing: [`docs/DRIVER_KIT.md#signing`](https://github.com/GarnetWoA/GarnetWoA/blob/main/docs/DRIVER_KIT.md#signing).
 
 Secure Boot must be off. HVCI compatibility with a test-signed boot-start
 driver is unverified; reboot after enabling test-signing. The device RTC can
